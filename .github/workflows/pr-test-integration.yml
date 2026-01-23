@@ -158,7 +158,7 @@ jobs:
           fi
           exit $EXIT_CODE
       - name: Output test profiles and traces
-        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v4
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v4
         if: matrix.shard == 'profiled' && !cancelled() && steps.run-profiled-tests.outputs.upload_artifacts == 'true'
         with:
           name: integration-test-profiles-sqlite-nocgo-${{ github.run_number }}
